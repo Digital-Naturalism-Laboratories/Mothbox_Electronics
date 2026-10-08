@@ -1,5 +1,25 @@
 
 
+5.0.6- Sep 2026
+
+Front rotations
+
+U5 - 90R
+U18 - 270 R
+
+Back rotations
+H1 - 90 R
+
+Q2 - 90 r
+
+U3 - 90R
+U8- 90R
+
+
+
+PREVIOUS-----------------------------------------
+
+
 5.0.5 - March 21
 
 Only thing that needs rotate is 
@@ -9,7 +29,6 @@ U15/16 9 = 180
 
 
 
-PREVIOUS-----------------------------------------
 
 
 u18 90 r - now FIXED
