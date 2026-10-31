@@ -15,7 +15,9 @@ Q2 - 90 r
 U3 - 90R
 U8- 90R
 
-
+Parts:
+I swapped C172432 for the original transistor that went oops
+Also swapped C46061768. For the input pins of the moth beams
 
 PREVIOUS-----------------------------------------
 
