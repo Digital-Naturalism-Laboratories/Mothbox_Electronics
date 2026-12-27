@@ -15,6 +15,10 @@ Done: update zener diodes: D1+D2+D4 from 6.8V to 18V so they can cope better wit
 Done: Changed footprints of d1 d2 d4 to SOD 123 for bigger diode (AQ)
 Done: swapped out C14+C16 for smaller 470uF 50V SMD Caps.  The 1000uF ones are too high and easily damaged
 Done: swapped out R32 0R to 100R so that the RPi voltage is reduced from 5.40V to 5.25V
+  NOTE (2026-12-27): this swap was NOT kept. R32 is still 0 ohm (JLC part C21189) in the 5.0.4, 5.0.5 and 5.0.6 parts lists, and that is what we recommend ordering.
+  With 0 ohm, the 5V supply at the RPi usually measures about 5.25V to 5.35V in our field logs (the calculated value is 5.42V).
+  You could fit a 100 ohm resistor instead (JLC part C22775, same 0603 size) to lower it by about 0.13V.
+  We are staying with 0 ohm because over 100 devices have worked fine with it, and the higher voltage leaves more room for voltage dips under load.
 
 Minor changes:
 Done: Change Attractor Mounting holes to m3 from m2.5 to make it easier to zip tie (AQ)
